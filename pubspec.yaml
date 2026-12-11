@@ -24,18 +24,18 @@ dependencies:
   flutter_localizations:
     sdk: flutter
 
-  material_ui: 1.10.0
-  cupertino_ui: 1.1.6
+  material_ui: 1.13.0
+  cupertino_ui: 1.1.8
   collection: ^1.19.1
   path: ^1.9.1
   intl: ^0.20.3
   clock: ^1.1.3
   flutter_riverpod: 3.5.0
   riverpod_annotation: 4.0.8
-  go_router: 18.1.3
+  go_router: 18.2.0
   freezed_annotation: 3.1.0
   material_symbols_icons: 4.2960.0
-  slang: 4.19.2
+  slang: 4.19.3
   slang_flutter: 4.19.0
   timelines:
     path: ./packages/timelines
@@ -44,7 +44,7 @@ dependencies:
   package_info_plus: 10.2.2
   path_provider: 2.1.6
   http: 1.6.0
-  archive: 4.6.0
+  archive: 4.7.1
   animations: 3.0.0
   flutter_sticky_header: 0.11.0
   flutter_hooks: 0.21.4
@@ -57,14 +57,14 @@ dependencies:
   crypto: 3.0.8
   drift_db_viewer: 2.1.0
   google_fonts: 9.0.0
-  uuid: 4.6.0
+  uuid: 4.7.0
   tutorial_coach_mark: 1.3.4
   flutter_secure_storage: 11.2.0
-  firebase_core: 5.1.0
-  firebase_crashlytics: 6.0.1
-  firebase_remote_config: 7.0.1
+  firebase_core: 5.2.0
+  firebase_crashlytics: 6.1.0
+  firebase_remote_config: 7.1.0
   signed_spacing_flex: 1.1.0
-  flutter_svg: 2.3.2
+  flutter_svg: 2.5.1
   fractional_indexing: 1.0.0
   flutter_local_notifications:
     git:
@@ -82,13 +82,13 @@ dev_dependencies:
 
   flutter_lints: 6.0.0
   riverpod_generator: 4.0.10
-  build_runner: 2.16.2
+  build_runner: 2.17.1
   freezed: 4.0.3
-  go_router_builder: 4.5.3
+  go_router_builder: 4.5.4
   json_serializable: 6.15.2
-  mockito: 5.8.1
+  mockito: 5.9.0
   drift_dev: 2.35.3
-  pigeon: 29.1.1
+  pigeon: 29.2.0
   args: 2.7.0
   async: 2.13.1
 
